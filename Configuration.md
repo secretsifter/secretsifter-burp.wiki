@@ -29,7 +29,6 @@ Open **Secret Sifter, Settings**.
 |---|---|---|
 | Scan tier | FULL | Which scan phases run |
 | Entropy threshold | 3.5 | Minimum entropy for the high-entropy scanner |
-| PII detection | Enabled | Toggle SSN and credit-card scanning |
 | Scan request headers | Enabled | Scan custom request headers (for example `App_key`, `Ocp-Apim-Subscription-Key`) for credentials |
 | Allow insecure SSL | Disabled | Accept invalid TLS certs during bulk scan |
 | Custom rules enabled | Enabled | Toggle user-defined regex rules |
@@ -86,7 +85,6 @@ Open the **Settings** tabs in the Desktop app.
 | Enable scanning | On | Master on/off |
 | Scan tier | FULL | FAST / LIGHT / FULL |
 | Entropy threshold | 3.5 | Minimum entropy for the high-entropy scanner |
-| PII detection | On | SSN and credit-card scanning |
 | Scan request headers | On | Scan request headers for credentials |
 | Browser path | Auto | Path to the browser used by Browser Mode |
 | Playwright max pages | 100 | Crawl cap for Browser Mode |

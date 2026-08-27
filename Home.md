@@ -1,6 +1,6 @@
 # SecretSifter
 
-SecretSifter is a secret-detection tool that scans the traffic and content your browser actually receives at runtime, and flags exposed API keys, credentials, tokens, connection strings, and PII before an attacker finds them.
+SecretSifter is a secret-detection tool that scans the traffic and content your browser actually receives at runtime, and flags exposed API keys, credentials, tokens, and connection strings before an attacker finds them.
 
 It is maintained by an independent security researcher. The Burp edition documented in this wiki is open source under the MIT License.
 
@@ -34,7 +34,6 @@ All three detect the same secrets using the same two-layer engine: **134 anchore
 - Two-layer detection: anchored vendor-token rules plus context-gated patterns
 - Replay-authority filtering to suppress non-secret public identifiers
 - Generic key-value and high-entropy heuristics for unlisted vendors
-- PII detection (SSN, Luhn-validated credit card numbers)
 - Custom regex rules and an importable community rule set
 - HTML, CSV, and JSON reports
 - Optional AI Triage (analyst-assist, LLM-backed) that never replaces the deterministic rules

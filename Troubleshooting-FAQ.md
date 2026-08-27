@@ -28,7 +28,6 @@ Jump to your edition, or read the [FAQ](#faq) at the end.
 
 - Switch the scan tier to **FAST**.
 - Expand the CDN blocklist to skip high-volume analytics traffic.
-- Turn off PII detection if you do not need it.
 
 ### Findings show in the Bulk Scan table but not in the Dashboard
 

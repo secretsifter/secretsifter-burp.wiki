@@ -28,7 +28,7 @@ Examples: Cloudflare API tokens near `cloudflare` / `CF_API_TOKEN`, Datadog keys
 
 ### Heuristic scanners (FULL tier)
 
-For secrets that match no known vendor rule, the FULL tier adds heuristic scanners: a generic key-value scanner, a high-entropy scanner, SSR state-blob extraction, a JSON deep walker, an XML leaf scanner, a JavaScript getter-function scanner, URL-credential detection, and PII detection. Each hit passes the same classification gates that enforce the replay-authority criterion.
+For secrets that match no known vendor rule, the FULL tier adds heuristic scanners: a generic key-value scanner, a high-entropy scanner, SSR state-blob extraction, a JSON deep walker, an XML leaf scanner, a JavaScript getter-function scanner, and URL-credential detection. Each hit passes the same classification gates that enforce the replay-authority criterion.
 
 ## Severity and confidence
 

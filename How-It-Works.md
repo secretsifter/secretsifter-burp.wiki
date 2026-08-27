@@ -65,7 +65,6 @@ Beyond the two rule layers, the FULL tier adds heuristic scanners for secrets th
 - **JSON deep walker and XML leaf scanner:** recursively inspect structured API responses.
 - **Getter-function scanner:** catches secrets returned from JavaScript functions rather than assigned as bare literals.
 - **URL-credential scanner:** flags credentials embedded in URLs (`user:pass@host`, `?password=...`).
-- **PII scanner:** SSNs (with a nearby context keyword) and credit card numbers (validated with the Luhn checksum).
 
 Every heuristic hit passes through the same classification gates that enforce the replay-authority criterion (semantic key-name analysis, placeholder rejection, noise-key filtering, JWT and UUID suppression, and more). See [Detection Rules](Detection-Rules) for the rule model and [Configuration](Configuration) for the knobs that tune these gates.
 
@@ -77,6 +76,6 @@ Three tiers trade speed for coverage. You can change the tier in each edition's 
 |---|---|---|
 | **FAST** | Anchored rules and URL credentials | Quick recon, very large scopes |
 | **LIGHT** | FAST plus database connection strings and the 52 context-gated patterns | Standard engagements |
-| **FULL** | LIGHT plus the generic KV, high-entropy, SSR-blob, JSON, XML, getter, and PII scanners | Deep audits and bug bounty |
+| **FULL** | LIGHT plus the generic KV, high-entropy, SSR-blob, JSON, XML, and getter scanners | Deep audits and bug bounty |
 
 Custom rules run on **all** tiers; they are never tier-gated.
