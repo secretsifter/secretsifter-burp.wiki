@@ -17,6 +17,7 @@ SecretSifter has three editions. Install the one that fits how you work. Each se
 
 | Item | Requirement |
 |---|---|
+| SecretSifter | Burp edition **v1.0.3** (latest release) |
 | Burp Suite | Professional or Community, version 2024.7 or later |
 | Java | 17 or later (bundled with Burp, nothing to install separately) |
 | OS | macOS (Intel or Apple Silicon), Windows (x64), or Linux |
@@ -107,7 +108,7 @@ Click the SecretSifter toolbar icon to open the popup, then turn **Scanning** on
 
 ### Install
 
-1. Download the installer, `SecretSifter-<version>-Setup.exe`, from the latest release (for example `SecretSifter-1.7.7.exe`).
+1. Download the Windows installer (`SecretSifter-<version>-Setup.exe`) from the latest release.
 2. Double-click the installer.
 3. If Windows SmartScreen appears, click **More info**, then **Run anyway**.
 4. The app installs per-user to `%LOCALAPPDATA%\SecretSifter` and creates Start menu and (optionally) Desktop shortcuts.
